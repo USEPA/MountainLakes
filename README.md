@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Mountain Lake Condition in the United States
 
 A supplementary R packed to the article "Ecological condition of mountain lakes in the conterminous United States and vulnerability to human development".
